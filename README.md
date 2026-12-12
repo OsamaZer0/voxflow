@@ -56,7 +56,7 @@ Local ASR engines (`whisper.cpp`, Parakeet, Cohere Transcribe) are fast for Engl
 
 ### Install
 ```bash
-git clone <your-repo-url> voxflow
+git clone https://github.com/OsamaZer0/voxflow.git voxflow
 cd voxflow
 ./install.sh
 ```
