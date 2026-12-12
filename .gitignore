@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+*.wav
+*.ogg
+*.bak*
+keys.json
+settings.json
+snippets.json
+.pytest_cache/
+.venv/
+dist/
+build/

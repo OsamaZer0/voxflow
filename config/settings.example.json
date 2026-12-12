@@ -1,0 +1,25 @@
+{
+  "cleanup_level": "light",
+  "thinking_level": "minimal",
+  "default_style": "formal",
+  "ide_context_enabled": true,
+  "auto_snippets_enabled": true,
+  "pause_media_in_live": true,
+  "mic_gain_live": 2.5,
+  "mic_gain_batch": 1.8,
+  "silence_rms_threshold": 18.0,
+  "app_styles": {
+    "whatsapp": "very_casual",
+    "telegram": "very_casual",
+    "discord": "casual",
+    "slack": "casual",
+    "thunderbird": "formal",
+    "gmail": "formal",
+    "obsidian": "formal",
+    "antigravity": "code",
+    "code": "code",
+    "cursor": "code",
+    "foot": "code",
+    "kitty": "code"
+  }
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=VoxFlow Smart Dictation Proxy (Gemini + Groq Failover)
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/voxtype-proxy
+Restart=always
+RestartSec=2
+Environment=XDG_RUNTIME_DIR=%t
+
+[Install]
+WantedBy=default.target

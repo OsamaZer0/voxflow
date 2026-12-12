@@ -1,0 +1,2 @@
+# Personal VoxFlow Dictation Dictionary
+# Add ONLY specific custom names or rare words you frequently dictate (one per line).
